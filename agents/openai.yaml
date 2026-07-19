@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT省流助手"
+  short_description: "省额度地分流任务、压缩提示词、纠偏结果"
+  default_prompt: "Use $gpt-efficient-guide to choose a simple AI route, compress my prompt, or write a correction for: [describe your task]."
